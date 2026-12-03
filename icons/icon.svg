@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="64" fill="#3a2418"/>
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#a8834a" stroke-width="10"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#a8834a" stroke-width="3"/>
+  <text x="256" y="330" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="230" font-style="italic" fill="#f2e8d0">E</text>
+  <text x="256" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#a8834a">✦</text>
+  <text x="256" y="412" text-anchor="middle" font-family="Georgia, serif" font-size="30" letter-spacing="6" fill="#a8834a">EDINA</text>
+</svg>

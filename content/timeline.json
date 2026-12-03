@@ -1,0 +1,46 @@
+{
+  "source": "cattleya-edina-tarihi-donemleri",
+  "eras": [
+    { "id": "kadim", "name": "I · Kadim Çağ", "from": "2021-03", "to": "2022-11", "summary": "Edina henüz adlandırılmamıştır; kopuş, güvensizlik ve tek başınalık iradesi bu çağda şekillenir." },
+    { "id": "kurulus", "name": "II · Kuruluş Çağı", "from": "2022-11-27", "to": "2024-05", "summary": "Kişisel tecrübe ilk kez mitolojik bir çerçeveye — bir ulus, bir hikâye evrenine — dönüşür." },
+    { "id": "smyrna", "name": "III · Smyrna Çağı", "from": "2024-09", "to": "2025-09", "summary": "Edina edebi bir düş olmaktan çıkıp kurumsallaşır; akademiler adlarını ve işlevlerini kazanır." },
+    { "id": "cumhuriyet", "name": "IV · Cumhuriyet Çağı", "from": "2025-09", "to": "", "summary": "İç siyaset billurlaşır, fraksiyonlar doğar; 14 Mart 2026'da Cumhuriyet ilan edilir." }
+  ],
+  "events": [
+    { "era": "kadim", "from": "2021-03", "to": "2021-05", "kind": "donem", "title": "Sürgün ve Yalnızlık Dönemi", "text": "Taşınmayla gelen kopuş; \"tek tabanca\" ilkesi ve kendi kendine yeten birey idealinin ilk taslağı." },
+    { "era": "kadim", "from": "2021-05", "to": "2021-12", "kind": "donem", "title": "İlk Zanaat Dönemi", "text": "StarLight oyun projesi; üretme iradesinin çekirdeği." },
+    { "era": "kadim", "from": "2021-12", "to": "2022-11", "kind": "donem", "title": "Selin Dönemi", "concept": "serino-donemi", "articles": ["cattleya-selin-in-etkisi-bir-reddedilisin-anatomisi-ve-oz-insanin-dogusu"], "text": "Gönül meselelerinin akademik ve entelektüel üretime dönüştürüldüğü ilk örüntü." },
+
+    { "era": "kurulus", "from": "2022-11-27", "kind": "olay", "title": "Edina'nın Doğuşu", "text": "Edina adı ilk kez bir ülke, bir hikâye evreni olarak yazılır: Tyrik–Serino kurucu miti. Edina tarihinin miladı." },
+    { "era": "kurulus", "from": "2022-11", "to": "2024-05", "kind": "donem", "title": "Sosyal Temizlik ve Elitizm", "concept": "sosyal-temizlik", "text": "Acı veren çevreyi kesme ve yalnızlığı kucaklama stratejisi; Soğukluk Problemi'nin kökü." },
+    { "era": "kurulus", "from": "2023", "to": "2024-05", "kind": "donem", "title": "Sınav ve Disiplin Dönemi", "text": "\"Hedefim üniversite kazanmak değil, güzel bir hikâye yazmak.\"" },
+    { "era": "kurulus", "from": "2024-05-22", "to": "2024-05-29", "kind": "olay", "title": "Mezuniyet", "text": "Lise hayatının kapanışı; Kuruluş Çağı'nın sembolik sonu." },
+
+    { "era": "smyrna", "from": "2024-09", "to": "2024-12", "kind": "donem", "title": "Yurt ve Uyum Dönemi", "concept": "rosania", "articles": ["cattleya-rosania-nin-dususu-ve-smyrna-gercekligi"], "text": "Rosania günlerinin geride kalışı, Smyrna'da yeniden kuruluş." },
+    { "era": "smyrna", "from": "2024-09", "to": "2025-05", "kind": "donem", "title": "Fontana Dönemi", "concept": "fontana", "text": "Paan'ın yaşam biçimine ve Soğukluk'a karşı ilk devrimci ruh." },
+    { "era": "smyrna", "from": "2025-03", "approx": true, "kind": "olay", "title": "Kara Devrim", "concept": "kara-devrim", "text": "Fontana döneminin girişimlerini sona erdiren kargaşa; ardından Nisan–Mayıs'ta zorlu toparlanma." },
+    { "era": "smyrna", "from": "2024-09", "to": "2025-08", "kind": "donem", "title": "Akademilerin Kuruluşu", "text": "Busena, Cattleya ve Lumiera kurumsal kimliklerine kavuşur; günlük, akademik yayına dönüşür." },
+    { "era": "smyrna", "from": "2025-06", "to": "2025-10-09", "kind": "donem", "title": "Viola Devrimi", "concept": "viola-devrimi", "text": "Mevcut düzeni kurtarma çabalarının kıvılcımı; 9 Ekim 2025'te tamamlanır, Lauma reformlarıyla toparlanma." },
+    { "era": "smyrna", "from": "2025-08", "to": "2025-09", "kind": "donem", "title": "Violet Nouveau Dönemi", "text": "Dışa dönük hedeflerden içe dönük bir \"alıcılık\" ilkesine geçiş: ilk açık politika değişikliği ilanı." },
+
+    { "era": "cumhuriyet", "from": "2025-09", "to": "2026-02", "kind": "donem", "title": "Montclair Çekilmesi", "concept": "montclair", "articles": ["cattleya-montclair-cekilmesi"], "text": "Akademik yenilgiler, tükenmişlik ve Rosania'ya çekilme." },
+    { "era": "cumhuriyet", "from": "2025-09", "to": "2026-02", "kind": "donem", "title": "Fraksiyonlaşma Dönemi", "articles": ["cattleya-edina-fraksiyonlari-nin-dogusu"], "text": "Radikaller, Sol Parti, Serinistler ve Lapinistler: Edina'nın iç siyaseti billurlaşır." },
+    { "era": "cumhuriyet", "from": "2025-11", "kind": "olay", "title": "Turkish Curse", "concept": "turkish-curse", "text": "Sorunsalın adlandırılması." },
+    { "era": "cumhuriyet", "from": "2025-11-05", "kind": "olay", "title": "Vize Felaketi", "articles": ["cattleya-devrimci-ruh-vize-vivian-ve-mayis"], "text": "Akademik yenilgi; devrimci sürecin başlangıç noktası." },
+    { "era": "cumhuriyet", "from": "2025-12", "approx": true, "kind": "olay", "title": "Crying Night", "concept": "crying-night", "text": "Ekonomi, tükenmişlik ve Busena krizinin üst üste geldiği aylar." },
+    { "era": "cumhuriyet", "from": "2025-12-20", "to": "2025-12-22", "kind": "olay", "title": "Sonların Haftası", "text": "Basın baskısı altında hükümet düşer." },
+    { "era": "cumhuriyet", "from": "2026-01-30", "kind": "olay", "title": "Vivian Devrimi", "concept": "vivian-devrimi", "articles": ["cattleya-devrimci-ruh-vize-vivian-ve-mayis"], "text": "Le Point 233-30: \"İktidar Vivian ve Elarianların eline geçti.\" Anayasa iptali, Smyrna'ya dönüş ve Cumhuriyet'in yolu." },
+    { "era": "cumhuriyet", "from": "2026-03-14", "kind": "olay", "title": "Cumhuriyetin İlanı", "concept": "edina-cumhuriyeti", "articles": ["cattleya-cumhuriyet-ispati-tarihsel-inceleme"], "text": "Mart Mucizesi'nin doruğu: tek otoriteden müzakere eden kurumlara geçiş. Ay sonunda Radikal Sağ iktidara döner." },
+    { "era": "cumhuriyet", "from": "2026-03", "to": "2026-04", "kind": "donem", "title": "Pastelle Hareketi", "concept": "pastelle", "text": "Mart Mucizesi'yle birlikte Edina'yı güçlendiren hareket." },
+    { "era": "cumhuriyet", "from": "2026-04", "kind": "donem", "title": "Merisu Çağı", "concept": "merisu", "text": "Toplumsal sermayede yükseliş, akademik üretimde patlama. Sürmekte." },
+    { "era": "cumhuriyet", "from": "2026-04-20", "kind": "olay", "title": "Merida Rönesansı ve 20 Nisan Bildirisi", "concept": "merida-ronesansi", "articles": ["cattleya-serino-nun-cokusu-pasifligin-prangalarindan-manizm-ve-merida-ronesansi"], "text": "Yeniden doğuş dili; Manizm'in yükselişi." },
+    { "era": "cumhuriyet", "from": "2026-04", "to": "2026-05", "kind": "donem", "title": "Puki Kalkınması", "concept": "puki-kalkinmasi", "text": "Reddin \"yatırım zararı\" diliyle yeniden çerçevelenmesi." },
+    { "era": "cumhuriyet", "from": "2026-05-17", "kind": "olay", "title": "Robestizm'in Doğuşu", "concept": "robestizm", "articles": ["cattleya-idealin-celik-aynasi-maximilien-robespierreden-edinanin-robestisme-dok", "cattleya-umutlarin-cokusu-ve-ofkenin-dogusu"], "text": "Robéstisme'in ilk kaydı; 21 Mayıs Bildirisi ve \"Av Mevsimi\" onu izler." },
+    { "era": "cumhuriyet", "from": "2026-05-28", "kind": "olay", "title": "Mayıs Devrimi", "concept": "mayis-devrimi", "articles": ["cattleya-mayis-devrimi-ve-onlara-karsi-savas"], "text": "Bildirilerle \"Onlar\"a karşı savaş ilanı; kalıcı mirası savaş dili ve \"hak\" kavramı." },
+    { "era": "cumhuriyet", "from": "2026-06", "kind": "olay", "title": "Haziran Kırılması", "concept": "haziran-kirilmasi", "text": "Sosyal piyasadan çekiliş ve yeni gerçeklik inşası." },
+    { "era": "cumhuriyet", "from": "2026-07-04", "kind": "olay", "title": "Marina Yasası", "concept": "marina-yasasi", "text": "Partnerin \"söz hakkı\" tartışması: önce tanınır, sonra otorite lehine değiştirilir." },
+    { "era": "cumhuriyet", "from": "2026-08-26", "kind": "olay", "title": "Pembe Kıyamet", "concept": "pembe-kiyamet", "text": "Le Point 240-26: \"…ve şimdi daha beteri geliyor: Pembe Kıyamet.\"" },
+    { "era": "cumhuriyet", "from": "2026-10", "approx": true, "kind": "olay", "title": "Ekim Felaketi", "concept": "ekim-felaketi", "text": "Carmen döneminde gerilemenin başlangıcı." },
+    { "era": "cumhuriyet", "from": "2026-10-27", "to": "2026-10-28", "kind": "olay", "title": "Cumhuriyet İspatı ve Ekim Düzenlemesi", "articles": ["cattleya-cumhuriyet-ispati-tarihsel-inceleme"], "text": "242-27 ve 242-28 yazıları: rejimin meşruiyet ölçütleri yazıya geçirilir." }
+  ]
+}

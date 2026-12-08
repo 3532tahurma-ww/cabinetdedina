@@ -14,6 +14,7 @@
   --cattleya: #6a3d7c;
   --claire: #2f4f6e;
   --lumiera: #9a6b14;
+  --ophelia: #2f6b66;
   --daily: #3a2a1e;
   --gazette: #5d4a2c;
   --serbest: #22402f;
@@ -38,6 +39,7 @@
   --cattleya: #c49ad6;
   --claire: #8fb4d8;
   --lumiera: #e0b860;
+  --ophelia: #7fc4bc;
   --daily: #d9c6a6;
   --gazette: #cdb27f;
   --serbest: #8fbf9d;
@@ -61,6 +63,7 @@
   --cattleya: #c49ad6;
   --claire: #8fb4d8;
   --lumiera: #e6be62;
+  --ophelia: #7fc4bc;
   --daily: #d9c6a6;
   --gazette: #cdb27f;
   --serbest: #86b892;
@@ -387,7 +390,7 @@ details[open] > summary { margin-bottom: .4rem; }
 .colophon p { margin: .2rem 0; }
 
 .c-busena { --c: var(--busena); } .c-cattleya { --c: var(--cattleya); } .c-claire { --c: var(--claire); }
-.c-lumiera { --c: var(--lumiera); } .c-daily { --c: var(--daily); } .c-gazette { --c: var(--gazette); } .c-serbest { --c: var(--serbest); }
+.c-lumiera { --c: var(--lumiera); } .c-new { --c: var(--oxblood); } .c-ophelia { --c: var(--ophelia); } .c-daily { --c: var(--daily); } .c-gazette { --c: var(--gazette); } .c-serbest { --c: var(--serbest); }
 
 /* ---------------- Timeline */
 .tl-filter { margin: .6rem 0 1rem; }

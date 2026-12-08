@@ -1,7 +1,7 @@
 {
   "name": "Cabinet d'Edina — Akademiler Kıraathanesi",
   "short_name": "Cabinet d'Edina",
-  "description": "Busena, Cattleya, Claire ve Lumiera akademilerinin makaleleri, The Daily ve gazeteler: oku, tartış, yaz.",
+  "description": "Busena, Cattleya, Claire, Lumiera ve Ophelia akademilerinin makaleleri, The Daily ve gazeteler: oku, tartış, yaz.",
   "lang": "tr",
   "start_url": "./",
   "scope": "./",

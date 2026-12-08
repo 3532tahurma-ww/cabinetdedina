@@ -1,6 +1,6 @@
 /* Cabinet d'Edina service worker.
  * Bump VERSION on every deploy so clients pick up the new shell. */
-const VERSION = 'v1.5.1';
+const VERSION = 'v1.5.3';
 const SHELL = `edina-shell-${VERSION}`;
 const DATA = 'edina-data';     // library.json & concepts.json (stale-while-revalidate)
 const MEDIA = 'edina-media';   // images, PDFs, fonts (cache-first)

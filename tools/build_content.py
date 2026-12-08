@@ -32,6 +32,7 @@ COLLECTIONS = [
     ("Cattleya Academy", "cattleya", "Cattleya Academy", "academy", "Edina tarihi, siyaset ve devrimler"),
     ("Claire Academy", "claire", "Claire Academy", "academy", "Psikoloji, iletişim ve manipülasyon"),
     ("Lumiera Akademia", "lumiera", "Lumiera Akademia", "academy", "Felsefe, iktidar ve sistem tasarımı"),
+    ("Ophelia Academy", "ophelia", "Ophelia Academy", "academy", "Güven, kurumlar ve toplumsal inşa"),
     ("Daily", "daily", "The Daily", "daily", "Günlük bültenler"),
     ("Newspapers", "gazette", "Gazeteler", "gazette", "La Croissance, Les Faits, Le Point ve diğerleri"),
 ]

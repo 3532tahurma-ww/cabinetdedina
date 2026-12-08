@@ -12,7 +12,7 @@
   const SERBEST = { id: 'serbest', name: 'Serbest Kürsü', kind: 'user', motto: 'Okurların kaleminden çıkan yazılar' };
   const STANCES = { lehte: 'Lehte', aleyhte: 'Aleyhte', soru: 'Soru', serh: 'Şerh' };
   const VOTES = { a: 'Katılıyorum', d: 'Karşıyım', s: 'Çekimser' };
-  const CREST = { busena: 'B', cattleya: 'C', claire: 'Cl', lumiera: 'L', daily: 'D', gazette: 'G', serbest: '✒' };
+  const CREST = { busena: 'B', cattleya: 'C', claire: 'Cl', lumiera: 'L', ophelia: 'O', daily: 'D', gazette: 'G', serbest: '✒' };
   const TRACKS = [
     { file: 'audio/The_Pendulum_s_Grace.mp3', title: "The Pendulum's Grace" },
     { file: 'audio/Winter_in_the_Conservatory.mp3', title: 'Winter in the Conservatory' },
@@ -176,9 +176,13 @@
     return bits.join(' · ');
   }
 
+  const NEW_DAYS = 14;
+  const isNew = (a) => !a.user && a.collection !== 'daily' && a.collection !== 'gazette' && a.date && Date.now() - new Date(a.date) < NEW_DAYS * 864e5;
+
   function artItem(a, opts = {}) {
     const dc = threadCount('a:' + a.id), nc = (S.notes[a.id] || []).length;
     const flags = [
+      isNew(a) && !S.read[a.id] ? '<span class="tag fill c-new" title="Son eklenenlerden">Yeni</span>' : '',
       S.read[a.id] ? '<span title="Okundu">✓</span>' : '',
       S.bookmarks.includes(a.id) ? '<span title="Okuma listesinde">☆</span>' : '',
       dc ? `<span class="tag" title="Münazara">✉ ${dc}</span>` : '',
@@ -337,7 +341,8 @@
     const all = arts();
     const today = new Date().toISOString().slice(0, 10);
     const longOnes = LIB.articles.filter((a) => a.words > 700 && a.collection !== 'daily' && a.collection !== 'gazette');
-    const feat = longOnes.length ? longOnes[hashStr(today) % longOnes.length] : null;
+    const fresh = LIB.articles.filter(isNew).sort((a, b) => b.date.localeCompare(a.date));
+    const feat = fresh[0] || (longOnes.length ? longOnes[hashStr(today) % longOnes.length] : null);
     const open = S.agenda.filter((g) => g.status === 'open').sort((a, b) => lastActivity(b).localeCompare(lastActivity(a)));
     const lead = open[0];
     const cons = conceptsAll();
@@ -361,7 +366,7 @@
           <a class="btn" href="#/gundem/${esc(lead.id)}">Müzakereye katıl »</a>`;
       })()
       : feat
-        ? `<div class="kicker">Günün Makalesi · ${esc(coll(feat.collection).name)}</div>
+        ? `<div class="kicker">${isNew(feat) ? 'Yeni Eser' : 'Günün Makalesi'} · ${esc(coll(feat.collection).name)}</div>
           <h2><a href="#/makale/${encodeURIComponent(feat.id)}">${esc(feat.title)}</a></h2>
           <div class="meta muted">${artMeta(feat)}</div>
           <p class="dropcap">${esc(plainOf(feat).slice(0, 520))}…</p>
@@ -372,6 +377,7 @@
       <div class="cols two">
         <section>
           <div class="front-lead">${leadHTML}</div>
+          ${fresh.length ? `<h2 class="section-h">Yeni Eklenenler</h2><ul class="list">${fresh.slice(0, 6).map((a) => artItem(a, { coll: true })).join('')}</ul>` : ''}
           <h2 class="section-h">Akademiler</h2>
           <div class="grid">${LIB.collections.filter((c) => c.kind === 'academy').map((c) => `
             <a class="card academy-card c-${esc(c.id)}" href="#/akademi/${esc(c.id)}">
